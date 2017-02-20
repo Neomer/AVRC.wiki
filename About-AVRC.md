@@ -1,5 +1,5 @@
 ## WHAT is AVRC?
-AVRC is easy to use C-like libraries for AVR micro-controllers' programming.
+AVRC is easy-to-use C-like libraries for AVR micro-controllers' programming.
 
 ## WHY is AVRC?
 AVRC consists of simple .H headers files, thanks to final size of HEX file is similar same as if you'd write all source code on simple C.
