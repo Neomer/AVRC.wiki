@@ -7,4 +7,4 @@ AVRC consists of simple .H headers files, thanks to final size of HEX file is si
 ## HOW is AVRC?
 To use AVRC you should follow this simple steps:
 * Clone this repository to your local machine
-* Add to your project path to folder 'AVRC/include/'
+* Add to your project 'AVRC/include/'
