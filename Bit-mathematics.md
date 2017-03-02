@@ -15,6 +15,7 @@ int main() {
 
 List of all functions:
 - setLow(A, N)
+
 Function sets bit N (zero-based) in variable A to zero.
 Example:
 ````````
